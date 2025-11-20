@@ -1,0 +1,204 @@
+/* ----------- GLOBAL STYLING ----------- */
+body {
+    margin: 0;
+    font-family: Comic Sans MS, Arial, sans-serif;
+    background: url('https://images.unsplash.com/photo-1506784983877-45594efa4cbe') 
+      no-repeat center center fixed;
+    background-size: cover;
+    color: #fff;
+  }
+  
+  header {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 20px;
+    text-align: center;
+  }
+  
+  nav a {
+    color: #ffeb3b;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 20px;
+  }
+  
+  nav a:hover {
+    color: #fff;
+  }
+  
+  /* ----------- HERO SECTION ----------- */
+  .hero {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: rgba(0, 0, 0, 0.5);
+    margin: 30px;
+    border-radius: 20px;
+  }
+  
+  .hero h2 {
+    font-size: 40px;
+    color: #ffeb3b;
+  }
+  
+  .hero p {
+    font-size: 22px;
+  }
+  
+  /* ----------- GENERIC SECTION ----------- */
+  section {
+    padding: 50px;
+    margin: 30px;
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 20px;
+  }
+  
+  section h2 {
+    font-size: 35px;
+    color: #ffeb3b;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  /* ----------- CARD STYLE (Lessons + Projects + About) ----------- */
+  .card {
+    background-color: rgba(0, 0, 0, 0.6);
+    border: 2px solid #ffeb3b;
+    padding: 30px;
+    margin: 30px auto;
+    width: 85%;
+    max-width: 900px;
+    border-radius: 15px;
+  }
+  
+  .card p {
+    font-size: 20px;
+    line-height: 1.6;
+  }
+  
+  .card ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+  }
+  
+  .card ul li {
+    background: rgba(255, 235, 59, 0.2);
+    border: 2px solid #ffeb3b;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 20px;
+    margin: 10px 0;
+    transition: transform 0.2s, background 0.2s;
+  }
+  
+  .card ul li:hover {
+    transform: scale(1.03);
+    background: rgba(255, 235, 59, 0.3);
+  }
+  
+  /* ----------- LESSONS PAGE ----------- */
+  .lesson-block {
+    margin: 25px 0;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.55);
+    border: 2px dashed #ffeb3b;
+    border-radius: 15px;
+    transition: transform 0.2s;
+  }
+  
+  .lesson-block:hover {
+    transform: scale(1.02);
+  }
+  
+  /* ----------- PROJECTS PAGE ----------- */
+  .project-category {
+    border-left: 6px solid #ffeb3b;
+    padding-left: 20px;
+    margin-bottom: 25px;
+  }
+  
+  .project-category h3 {
+    font-size: 28px;
+    color: #ffeb3b;
+    margin: 0 0 10px 0;
+  }
+  
+  .project-category ul li {
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 8px;
+  }
+  
+  /* ----------- PROJECT CARDS ON HOME PAGE ----------- */
+  .project-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+  }
+  
+  .project-item {
+    background-color: rgba(0, 0, 0, 0.6);
+    border: 2px solid #ffeb3b;
+    padding: 20px;
+    width: 280px;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  
+  .project-item h3 {
+    color: #ffeb3b;
+  }
+  
+  .project-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #ffeb3b;
+  }
+  
+  /* ----------- BUTTON ----------- */
+  .btn {
+    display: inline-block;
+    padding: 15px 30px;
+    font-size: 24px;
+    color: #000;
+    background: #ffeb3b;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 10px;
+    transition: background 0.3s, transform 0.2s;
+  }
+  
+  .btn:hover {
+    background: #fff;
+    transform: scale(1.1);
+  }
+  
+  /* ----------- FOOTER ----------- */
+  footer {
+    text-align: center;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: #ffeb3b;
+    margin-top: 40px;
+    border-radius: 10px;
+  }
+  
+  /* ----------- RESPONSIVE ----------- */
+  @media (max-width: 700px) {
+    nav a {
+      display: inline-block;
+      margin: 10px;
+    }
+  
+    section,
+    .card {
+      width: 90%;
+      padding: 30px;
+    }
+  
+    .project-list {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
